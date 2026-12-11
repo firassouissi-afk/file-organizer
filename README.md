@@ -23,6 +23,14 @@ python -m pip install -r requirements.txt
 ```console
 python main.py ./Downloads
 python main.py ./Downloads --execute
+python main.py ./Downloads --watch
+```
+
+The first command only prints planned moves. The second applies them. Watch mode repeats the selected behavior every five seconds; use `Ctrl+C` to stop it. For example:
+
+```text
+report.pdf -> pdf/report.pdf
+photo.jpg -> jpg/photo.jpg
 ```
 
 ## How it works
@@ -32,8 +40,10 @@ Files in the selected folder are grouped by lowercase suffix. Preview is the def
 ## Project structure
 
 ```text
-main.py
-tests/
+03-file-organizer/
+├── main.py
+└── tests/
+    └── test_organizer.py
 ```
 
 ## Running the tests
